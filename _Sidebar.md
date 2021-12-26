@@ -1,5 +1,5 @@
 <ul>
-   <li><a href="https://github.com/SeokKyunNa/HomeCookingMaster/wiki">Home</a></li>
+   <li><a href="https://github.com/rhdfydrlal06/HomeCookingMaster/wiki">Home</a></li>
    <li>Team
       <ul>
        <li><a href="https://github.com/SeokKyunNa/HomeCookingMaster/wiki/Team-Introduction"> Team Introduction </a></li>
